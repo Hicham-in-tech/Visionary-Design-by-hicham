@@ -158,6 +158,27 @@ export default function Landing() {
             </div>
           </Link>
 
+          {/* Design 7 Card */}
+          <Link to="/design7" className="group relative bg-[#0A0A0A] rounded-3xl p-8 border border-white/10 hover:border-green-500/50 transition-all duration-500 overflow-hidden flex flex-col">
+            <div className="absolute inset-0 bg-gradient-to-br from-green-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+            <div className="relative z-10 flex flex-col h-full">
+              <div className="w-14 h-14 rounded-2xl bg-green-500/10 border border-green-500/20 flex items-center justify-center mb-6 group-hover:scale-110 group-hover:-rotate-3 transition-transform duration-500">
+                <Leaf className="text-green-400" size={24} />
+              </div>
+              <div className="space-y-3 mb-8 flex-1">
+                 <span className="text-[10px] font-bold tracking-[0.2em] uppercase text-green-400">Concept VII</span>
+                <h2 className="text-2xl font-bold text-white group-hover:text-green-50 transition-colors">EL'E-S-R</h2>
+                <p className="text-white/50 text-sm font-light leading-relaxed">L'Enseignement Supérieur Redéfini, welcoming campus.</p>
+              </div>
+              <div className="flex items-center justify-between border-t border-white/10 pt-4 mt-auto">
+                <span className="text-xs font-medium text-white/70 group-hover:text-white transition-colors">Initialize</span>
+                <div className="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center group-hover:bg-green-500 group-hover:text-white transition-colors">
+                  <ArrowRight size={14} className="-rotate-45 group-hover:rotate-0 transition-transform duration-300" />
+                </div>
+              </div>
+            </div>
+          </Link>
+
         </div>
         
         {/* Footer/Navigation hint */}
